@@ -1,0 +1,13 @@
+{
+  "name": "capsolver-nodejs-demo",
+  "version": "1.0.0",
+  "description": "Capsolver Node.js Demo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "type": "module"
+}
